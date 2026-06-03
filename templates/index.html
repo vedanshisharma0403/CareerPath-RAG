@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CareerPath RAG
+AI-Powered Skill Gap & Career Intelligence Platform</title>
+
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            background:#f4f6f9;
+            padding:40px;
+        }
+
+        .container{
+            max-width:900px;
+            margin:auto;
+            background:white;
+            padding:30px;
+            border-radius:12px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h1{
+            text-align:center;
+        }
+
+        textarea,input{
+            width:100%;
+            padding:12px;
+            margin-top:8px;
+            margin-bottom:20px;
+        }
+
+        button{
+            background:#2563eb;
+            color:white;
+            border:none;
+            padding:12px 20px;
+            cursor:pointer;
+            border-radius:6px;
+        }
+
+        .result{
+            margin-top:30px;
+            padding:20px;
+            background:#eef4ff;
+            border-radius:10px;
+            white-space:pre-wrap;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>CareerPath RAG</h1>
+
+    <p>
+        AI-Powered Skill Gap & Career Recommendation System
+    </p>
+
+    <form method="POST">
+
+        <label><b>Your Skills</b></label>
+
+        <textarea
+            name="skills"
+            rows="5"
+            placeholder="Python, SQL, Power BI"></textarea>
+
+        <label><b>Career Goal</b></label>
+
+        <input
+            type="text"
+            name="goal"
+            placeholder="AI Engineer">
+
+        <button type="submit">
+            Analyze Career Path
+        </button>
+
+    </form>
+
+    {% if result %}
+    <div class="result">
+        {{ result }}
+    </div>
+    {% endif %}
+
+</div>
+
+</body>
+</html>
